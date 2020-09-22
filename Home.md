@@ -1,8 +1,8 @@
 # Team and Title Details
 Team Details: 
-> Samuel Law Yik Sen (101232095)
-> Wong Jun Kiet (101231885)
-> Melvin Lau Zhi Lung (100080280)
+1. * Samuel Law Yik Sen (101232095)
+1. * Wong Jun Kiet (101231885)
+1. * Melvin Lau Zhi Lung (100080280)
 
 Title: Battleship
 
