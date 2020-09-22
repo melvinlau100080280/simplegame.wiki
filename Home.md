@@ -61,12 +61,12 @@ Based on Milton Bradley version of the rules, the five ships are:
 * Cruiser, which has three holes
 * Submarine, which has three holes
 * Destroyer, which has two holes
-:
+
 At each turn, each player takes turns firing shots by calling out the grid coordinates. If it is a hit, their opponent must announce that a ship has been hit and mark the position with a red peg. Otherwise, their opponent states that the shot was a miss and mark the position with a white peg. The player must tell their opponent when the player ship is sunk.
 
 The first player to sink all five of their opponent's ships wins the game.
 
 # Assets
-Images
-Sound effects
+* Images
+* Sound effects
 
