@@ -9,7 +9,7 @@ Title: Battleship
 # Overview of the gameplay
 Battleship is a strategy board game for 2 players. Players secretly set up their ships on their grid before the game starts.Players take turns to guess locations of other players' ships on a grid. The first player to sink all their opponent ships wins the game.
 # Game screens and flow
-
+![Game flow](https://raw.githubusercontent.com/melvinlau100080280/simplegame/master/screenflow.jpeg)
 ## Main Menu
 
 
