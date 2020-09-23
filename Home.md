@@ -26,26 +26,33 @@ The user interface of this battleship game might differ in the future but our te
 
 ## Main Menu
 ![Main Menu](https://user-images.githubusercontent.com/71121547/93974943-3218ae00-fda9-11ea-8780-acef7b10b610.jpg)
+
 When the user enters the game, they will see four buttons in our game main menu. “Start Game” button to enter the gameplay itself, “Options” button to change some basic modifiable components to the UI, “Leaderboard” button to show high scores from different players, and lastly “Exit” button to exit the game. Each button comes with their own sound effects.
 
 ### Main Menu -> Start Game
+![Start Game](https://user-images.githubusercontent.com/71121547/93978131-1f54a800-fdae-11ea-981b-62aafb75bccd.jpg)
 
 As the user clicks “Start Game”, the game will prompt the user to enter their desired username for the game to be recorded to the leaderboards. There will be a field to enter username and a button to confirm it. The confirm button comes with a clear sound effect.
 
 ### Main Menu -> Start Game ->Battleship Placement
+![Battleship Placement](https://user-images.githubusercontent.com/71121547/93978182-3398a500-fdae-11ea-81f0-543ccedecc43.jpg)
 
 In the battleship placement page, the user gets to choose the type of ships shown above on the right and place them on the grid 10x10 on the right. The “Next” button is placed below the grid, and it will be disabled by default, it will enable after all ships are placed. Instructions of the gameplay will be placed at the bottom of the page. All ship buttons will have their own “ship” sound effect and the “Next” button will have a click sound effect.
 
 ### Main Menu -> Start Game ->Battleship Placement -> Gameplay
+![Gameplay](https://user-images.githubusercontent.com/71121547/93978294-5a56db80-fdae-11ea-983c-d396c2b6f281.jpg)
 
 In the attacking phase of the game, the user's grid is on the left (with visible ship placement) and target grid on the right (blank by default, shows misses or successful hits). Users can insert coordinates into the field (as shown above). Extra statistics are shown on the right side of the field which shows successful hits called, total of missed hits and opponent’s successful hits. The user will have a green mark on the target grid for successful hit and red mark for unsuccessful hit on the coordination. If the user receives successful hits from the opponent, the user's grid will have a red mark on the coordination. Each of the interactions will have explosive sound effects. The user can quit the main menu with the “X” button on the top right.
 ### Main Menu -> Start Game ->Battleship Placement -> Gameplay ->Leaderboards
+![Leaderboard](https://user-images.githubusercontent.com/71121547/93978480-a4d85800-fdae-11ea-8403-182b52cced30.jpg)
 
 After completing the game with a winner, the user will be directed to the leaderboard page to show their rankings details. The exit button will redirect the user back to the main menu.
 ### Main Menu -> Options
+![Options](https://user-images.githubusercontent.com/71121547/93978571-c6d1da80-fdae-11ea-89e8-4b5f617f5669.jpg)
 
 The interface is simple with settings title on the left and modifiable slider on the right.
 ### Main Menu -> Help
+![Untitled Diagram (6)](https://user-images.githubusercontent.com/71121547/93978647-dc470480-fdae-11ea-8970-90624da64f0e.jpg)
 
 The interface is simple with basic instructions and gameplay rules.
 # Gameplay
