@@ -11,7 +11,7 @@ Battleship is a strategy board game for 2 players. Players secretly set up their
 3.Game screens and flow
 
 # Main Menu
-![Main Menu](https://raw.githubusercontent.com/melvinlau100080280/simplegame/master/Main.png)
+
 
 
 ## Place battleships on grid
