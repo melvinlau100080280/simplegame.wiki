@@ -25,7 +25,7 @@ Battleship is a strategy board game for 2 players. Players secretly set up their
 The user interface of this battleship game might differ in the future but our team has come out with some basic game design ideas and structure. The structure of the game will display in wireframe forms as follows:
 
 ## Main Menu
-![Main Menu](https://drive.google.com/file/d/1Qwl-f2CRB3eqpVcXm1wzaQ2ZRSmWWDZZ/view?usp=sharing)
+![Main Menu](https://user-images.githubusercontent.com/71121547/93974943-3218ae00-fda9-11ea-8780-acef7b10b610.jpg)
 When the user enters the game, they will see four buttons in our game main menu. “Start Game” button to enter the gameplay itself, “Options” button to change some basic modifiable components to the UI, “Leaderboard” button to show high scores from different players, and lastly “Exit” button to exit the game. Each button comes with their own sound effects.
 
 ### Main Menu -> Start Game
