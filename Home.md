@@ -1,6 +1,8 @@
 # Team and Title Details
 Team Details: 
 ### 1. * Samuel Law Yik Sen (101232095)
+### Profile: 
+Hi, I'm Samuel and I'm from Sibu, Sarawak. I'm taking Bachelor in Computer Science major in software development.
 ### 2. * Wong Jun Kiet (101231885)
 ### 3. * Melvin Lau Zhi Lung (100080280)
 ![Melvin_portrait](https://user-images.githubusercontent.com/71121547/94460369-3569ca80-01eb-11eb-9624-d5076f2e48ae.jpg)
