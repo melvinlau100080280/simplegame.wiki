@@ -1,10 +1,13 @@
 # Team and Title Details
 Team Details: 
-1. * Samuel Law Yik Sen (101232095)
-1. * Wong Jun Kiet (101231885)
-1. * Melvin Lau Zhi Lung (100080280)
+### 1. * Samuel Law Yik Sen (101232095)
+### 2. * Wong Jun Kiet (101231885)
+### 3. * Melvin Lau Zhi Lung (100080280)
+![Melvin_portrait](https://user-images.githubusercontent.com/71121547/94460369-3569ca80-01eb-11eb-9624-d5076f2e48ae.jpg)
+### Profile: 
+Hi everyone, I'm Melvin and I'm a local in Kuching. I'm a student major in software development and I'm enjoy creating mini-websites during spare time. 
 
-Title: Battleship
+### Title: Battleship
 
 # Overview of the gameplay
 Battleship is a strategy board game for 2 players. Players secretly set up their ships on their grid before the game starts.Players take turns to guess locations of other players' ships on a grid. The first player to sink all their opponent ships wins the game.
