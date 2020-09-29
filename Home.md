@@ -1,9 +1,9 @@
 # Team and Title Details
 Team Details: 
 ### 1. * Samuel Law Yik Sen (101232095)
+![me](https://user-images.githubusercontent.com/71066472/94519286-e6f51400-025c-11eb-9703-5cb967b245f1.png)
 ### Profile: 
 Hi, I'm Samuel. I'm a student of Bachelor in Computer Science major in software development.
-![me](https://user-images.githubusercontent.com/71066472/94519286-e6f51400-025c-11eb-9703-5cb967b245f1.png)
 ### 2. * Wong Jun Kiet (101231885)
 
 ![myimage](https://user-images.githubusercontent.com/71080872/94519523-3fc4ac80-025d-11eb-813a-fe353b7142b2.jpg)
