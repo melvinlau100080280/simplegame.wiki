@@ -5,7 +5,7 @@ Team Details:
 Hi, I'm Samuel and I'm from Sibu, Sarawak. I'm taking Bachelor in Computer Science major in software development.
 ### 2. * Wong Jun Kiet (101231885)
 ### Profile: 
-Hi, I'm Jun Kiet and my semester is Year 1 semester 2. I'm currently student of Computer Science and major in software development.
+Hi, I'm Jun Kiet. I'm currently student of Computer Science major in software development and my semester is Year 1 semester 2.
 ### 3. * Melvin Lau Zhi Lung (100080280)
 ![Melvin_portrait](https://user-images.githubusercontent.com/71121547/94460369-3569ca80-01eb-11eb-9624-d5076f2e48ae.jpg)
 ### Profile: 
