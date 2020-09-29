@@ -3,6 +3,8 @@ Team Details:
 ### 1. * Samuel Law Yik Sen (101232095)
 ### Profile: 
 Hi, I'm Samuel. I'm a student of Bachelor in Computer Science major in software development.
+![me](https://user-images.githubusercontent.com/71066472/94518420-777f2480-025c-11eb-9848-05dfda47f161.jpg)
+
 ### 2. * Wong Jun Kiet (101231885)
 ### Profile: 
 Hi, I'm Jun Kiet. I'm currently student of Computer Science major in software development and my semester is Year 1 Sem 2.
