@@ -2,7 +2,7 @@
 Team Details: 
 ### 1. * Samuel Law Yik Sen (101232095)
 ### Profile: 
-Hi, I'm Samuel and I'm from Sibu, Sarawak. I'm taking Bachelor in Computer Science major in software development.
+Hi, I'm Samuel and I'm from Sibu, Sarawak. I'm a student of Bachelor in Computer Science major in software development.
 ### 2. * Wong Jun Kiet (101231885)
 ### Profile: 
 Hi, I'm Jun Kiet. I'm currently student of Computer Science major in software development and my semester is Year 1 Sem 2.
